@@ -1,7 +1,8 @@
-# Godot 4+ specific ignores
+# Godot-specific ignores
 .godot/
 *.translation
-
+*.import/
+export_presets.cfg
 # Mono/C# specific ignores
 .mono/
 bin/
@@ -15,3 +16,7 @@ Thumbs.db
 
 # Tránh đẩy file thiết lập cá nhân của VS Code
 .vscode/
+# Bỏ qua file chứa key bí mật
+.env
+.agentrules
+.agentrules
