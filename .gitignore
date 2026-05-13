@@ -1,0 +1,17 @@
+# Godot 4+ specific ignores
+.godot/
+*.translation
+
+# Mono/C# specific ignores
+.mono/
+bin/
+obj/
+Properties/
+*.csproj.user
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Tránh đẩy file thiết lập cá nhân của VS Code
+.vscode/
